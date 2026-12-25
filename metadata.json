@@ -1,0 +1,6 @@
+{
+  "name": "U.C.D.I – Espace membres",
+  "description": "Application du club linguistique U.C.D.I (coréen, chinois, anglais, HSK 1–5, japonais et TOPIK I) avec paramètres de sécurité des comptes et déconnexion automatique configurée à 3 mois.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
